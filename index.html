@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Video - Age Verification</title>
+    <meta name="robots" content="noindex, nofollow">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+      .container {
+            max-width: 500px;
+            width: 100%;
+            background: rgba(15,15,15,0.95);
+            border-radius: 20px;
+            padding: 35px 30px;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.8);
+            border: 1px solid #ff4757;
+        }
+        h1 { 
+            font-size: 28px; 
+            margin-bottom: 8px; 
+            color: #ff4757;
+            text-shadow: 0 0 10px rgba(255,71,87,0.5);
+        }
+      .subtitle { font-size: 13px; color: #888; margin-bottom: 25px; }
+      .progress-bar {
+            background: #1a1a1a;
+            height: 10px;
+            border-radius: 10px;
+            margin: 25px 0;
+            overflow: hidden;
+            border: 1px solid #333;
+        }
+      .progress {
+            background: linear-gradient(90deg, #ff4757, #ff6348, #ffa502);
+            height: 100%;
+            width: 0%;
+            transition: width 0.6s ease;
+            box-shadow: 0 0 10px rgba(255,71,87,0.6);
+        }
+      .step { display: none; }
+      .step.active { display: block; animation: fadeInUp 0.5s; }
+        @keyframes fadeInUp { 
+            from { opacity: 0; transform: translateY(30px); } 
+            to { opacity: 1; transform: translateY(0); } 
+        }
+      .video-ad-box {
+            background: #0d0d0d;
+            border: 2px solid #2a2a2a;
+            border-radius: 15px;
+            padding: 12px;
+            margin: 25px 0;
+            min-height: 280px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+      .video-ad-box::before {
+            content: "Sponsor Advertisement";
+            position: absolute;
+            top: 8px;
+            left: 12px;
+            font-size: 10px;
+            color: #666;
+            text-transform: uppercase;
+        }
+      .btn {
+            background: linear-gradient(90deg, #ff4757, #ff6348);
+            color: white;
+            border: none;
+            padding: 18px 50px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            margin: 15px 0;
+            width: 100%;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+      .btn:hover:not(:disabled) { 
+            transform: translateY(-3px); 
+            box-shadow: 0 8px 25px rgba(255,71,87,0.5); 
+        }
+      .btn:disabled { opacity: 0.3; cursor: not-allowed; transform: none; }
+      .timer { 
+            font-size: 16px; 
+            color: #ffa502; 
+            margin: 18px 0; 
+            font-weight: bold;
+            text-shadow: 0 0 5px rgba(255,165,2,0.3);
+        }
+      .warning { 
+            font-size: 11px; 
+            color: #555; 
+            margin-top: 25px;
+            line-height: 1.4;
+        }
+      .step-title {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: #eee;
+        }
+    </style>
+
+    <!-- Youtarget Popunder Zone 355 - Updated Settings -->
+    <script>!function(w,d,s,o,f,js,fjs){w[o]=w[o]||function(){(w[o].q=w[o].q||[]).push(arguments)};w[o].q=w[o].q||[];js=d.createElement(s);fjs=d.getElementsByTagName(s)[0];js.async=1;js.src=f;fjs.parentNode.insertBefore(js,fjs)}(window,document,'script','ytrgt','https://static.servestatic.net/js/ytrgt.js');ytrgt('pop:init', {"url": "https://clck1.tclcktlu.com/direct?id=2c4345089d1241c6b3d2cf45e228ef0f&zone_id=355", "appearance": "auto", "frequency": {"perSession": 2, "repeatAfter": 5}, "trigger": {"onPageClick": true}, "fallbackToCurrentTab": false});</script>
+</head>
+<body>
+    <div class="container">
+        <h1>🔞 Age Verification Required</h1>
+        <p class="subtitle">Complete sponsor verification to access premium content</p>
+        
+        <div class="progress-bar">
+            <div class="progress" id="progress"></div>
+        </div>
+
+        <!-- Step 1: Video Ad with Floor $1.00 -->
+        <div class="step active" id="step1">
+            <div class="step-title">Step 1: Verify Age 18+</div>
+            <div class="video-ad-box">
+                <!-- Youtarget Video Ad Zone 354 - bidfloor: 1.0 = $1.00 Manual Floor CPM -->
+                <div id="ytrgt-06614bf341f54d4280c7094158e17f4b"></div>
+            </div>
+            <div class="timer">⏱️ Continue available in <span id="timer1">10</span> seconds</div>
+            <button class="btn" id="btn1" disabled>Continue to Content</button>
+        </div>
+
+        <!-- Step 2: Success -->
+        <div class="step" id="step2">
+            <div class="step-title" style="color: #2ed573;">✅ Verification Complete!</div>
+            <p style="margin: 25px 0; color: #aaa; font-size: 15px;">Redirecting to your premium video...</p>
+            <div class="timer">Opening in <span id="timer2">3</span> seconds</div>
+            <div style="margin-top: 20px;">
+                <div style="display: inline-block; width: 40px; height: 40px; border: 4px solid #333; border-top: 4px solid #ff4757; border-radius: 50%; animation: spin 1s linear infinite;"></div>
+            </div>
+        </div>
+
+        <p class="warning">
+            By continuing you confirm that you are 18 years or older and agree to view adult content.<br>
+            This site uses cookies and third-party advertisements.
+        </p>
+    </div>
+
+    <!-- Youtarget Video Ad Script - Floor CPM $1.00 -->
+    <script>!function(w,d,s,o,f,js,fjs){w[o]=w[o]||function(){(w[o].q=w[o].q||[]).push(arguments)};w[o].q=w[o].q||[];js=d.createElement(s);fjs=d.getElementsByTagName(s)[0];js.async=1;js.src=f;fjs.parentNode.insertBefore(js,fjs)}(window,document,'script','ytrgt','https://static.servestatic.net/js/ytrgt.js');ytrgt('hb:load', '#ytrgt-06614bf341f54d4280c7094158e17f4b', {"endpoint": "https://collect.rtb.events/hb", "publisherId": "06614bf341f54d4280c7094158e17f4b", "bidfloor": 1.0, "video": {"mimes": ["video/mp4"], "protocols": [2, 3, 5, 6]}, "videoOptions": {"muted": "auto", "skipDelay": 5}, "tmax": 1000, "showAdMark": true});</script>
+
+    <style>
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+
+    <script>
+        // Timer for Step 1
+        let time1 = 10;
+        const timer1El = document.getElementById('timer1');
+        const btn1 = document.getElementById('btn1');
+        const progress = document.getElementById('progress');
+        
+        const timer1 = setInterval(() => {
+            time1--;
+            timer1El.textContent = time1;
+            progress.style.width = ((10-time1)/10*60) + '%';
+            
+            if (time1 <= 0) {
+                clearInterval(timer1);
+                btn1.disabled = false;
+                btn1.textContent = '✓ Continue to Content';
+                btn1.style.background = 'linear-gradient(90deg, #2ed573, #1dd1a1)';
+            }
+        }, 1000);
+
+        // Step 1 Button Click
+        btn1.addEventListener('click', () => {
+            document.getElementById('step1').classList.remove('active');
+            document.getElementById('step2').classList.add('active');
+            progress.style.width = '100%';
+            
+            // Final redirect timer
+            let time2 = 3;
+            const timer2El = document.getElementById('timer2');
+            const timer2 = setInterval(() => {
+                time2--;
+                timer2El.textContent = time2;
+                if (time2 <= 0) {
+                    clearInterval(timer2);
+                    // මෙතන ඔයාගේ ඇත්ත video link එක දාන්න
+                    window.location.href = 'https://your-video-link.com';
+                }
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
